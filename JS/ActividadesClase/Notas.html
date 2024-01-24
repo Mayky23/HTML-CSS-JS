@@ -1,0 +1,96 @@
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tabla de Notas</title>
+    <style>
+      table {
+        border-collapse: collapse;
+        margin: 10px;
+      }
+      th,
+        td {
+            border: 1px solid black;
+            padding: 5px;
+            
+        }
+
+        th {
+            text-align: center;
+        }
+
+        td {
+            text-align: center;
+        }
+
+        .suspenso {
+            background-color: #f86161;
+        }
+
+        .aprobado {
+            background-color: #ccffcc;
+        }
+
+        .bien {
+            background-color: #67dc67;
+        }
+
+        .notable {
+            background-color: #00ff00;
+        }
+
+        .sobresaliente {
+            background-color: #5bb1fd;
+        }
+    </style>
+  </head>
+  <body>
+    <h1>Tabla de Notas</h1>
+    <div id="tablaNotas"></div>
+
+    <script>
+    // Pedimos al usuario el número de alumnos
+    let numAlumnos = prompt("Introduce el número de alumnos:");
+
+    // Creamos la tabla de notas y la variable para el resumen
+    let tabla = "<table>";
+
+    // Pedimos al usuario los nombres y las notas de los alumnos
+    for (let i = 1; i <= numAlumnos; i++) {
+        let nombre = prompt(`Introduce el nombre del alumno ${i}:`);
+        let nota = parseInt(prompt(`Introduce la nota del alumno ${i}:`));
+
+        // Validamos que la nota esté entre 0 y 10
+        while (isNaN(nota) || nota < 0 || nota > 10) {
+        nota = parseInt(prompt(`La nota introducida no es válida. Introduce la nota del alumno ${i}:`));
+        }
+
+        // Calculamos la clasificación en letra y asignamos una clase CSS según la nota
+        let clasificacion;
+        if (nota < 5) {
+            clasificacion = "Suspenso";
+            clase = "suspenso";
+        } else if (nota >= 5 && nota < 6) {
+            clasificacion = "Aprobado";
+            clase = "aprobado";
+        } else if (nota >= 6 && nota < 7) {
+            clasificacion = "Bien";
+            clase = "bien";
+        } else if (nota >= 7 && nota < 9) {
+            clasificacion = "Notable";
+            clase = "notable";
+        } else {
+            clasificacion = "Sobresaliente";
+            clase = "sobresaliente";
+        }
+
+        // Añadimos una fila a la tabla de notas con los datos del alumno
+        tabla += `<tr><td>${nombre}</td><td>${nota}</td><td class="${clase}">${clasificacion}</td></tr>`;
+    }
+
+    // Cerramos la tabla de notas y la mostramos en la página
+    tabla += "</table>";
+    document.getElementById("tablaNotas").innerHTML = tabla;
+    </script>
+    
+  </body>
+  </html>

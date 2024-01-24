@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script>
+
+        var dni = prompt("Introduce el número del DNI");
+
+        while (dni.length !== 8) {
+        dni = prompt("El número del DNI debe tener 8 dígitos. Introduce el número del DNI");
+        }
+
+        var letraDNI = ["T","R","W","A","G","M","Y","F","P","D","X","B","N","J","Z","S","Q","V","H","L","C","K","E"];
+        var resto = dni % 23;
+        var letra = letraDNI[resto];
+
+        alert("La letra correspondiente al DNI "+ dni + " es: "+ letra);
+
+    </script>
+    <title>DNI</title>
+</head>
+<body>
+    <h1>CALCULADORA DE LETRA DEL DNI</h1>
+
+    
+</body>
+</html>

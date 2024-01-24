@@ -1,0 +1,76 @@
+#cabezera{
+    border: solid 1px;
+    border-radius: 3%;
+    width :100%;
+    height: 25%;  
+}
+header{
+    background-image: url("../imagenes/coche_PORTADA.png");
+    background-size: cover;
+    background-position: center ;
+    
+}
+#registro{
+    border: solid 2px;
+    border-radius: 3%;
+    width :5%;
+    height: 5%;
+}
+
+aside nav{
+    border: 2px solid black;
+    border-radius: 43px 43px 43px 43px;
+    -webkit-border-radius: 43px 43px 43px 43px;
+    -moz-border-radius: 43px 43px 43px 43px;
+    background: rgba(14,162,214,0.57);
+}
+
+aside {
+    float: left;
+    width: 200px;
+    height: 150px; 
+    padding-top: 40px;
+}
+
+#general{
+    box-shadow: 2px 2px 8px 8px #0056ff ;
+    width: 95%;
+    height: 200%;
+    background: #00ffe1;
+    background: linear-gradient(90deg,#00ffe1 15%, #0056ff 75%);
+    background: -webkit-linear-gradient(90deg,#00ffe1 15%, #0056ff 75%);
+    background: -moz-linear-gradient(90deg,#00ffe1 15%, #0056ff 75%);
+}
+.gallery-wrapper {
+    background-color: #dbdbdb;
+    box-sizing: border-box;
+    height: 195px;
+    overflow: hidden;
+}
+.gallery-scroll {
+    box-sizing: border-box;
+    height: 195px;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+.gallery {
+    background-color: #dbdbdb;
+    display: flex;
+    box-sizing: border-box;
+    width: max-content;
+    height: 180px;
+    padding: 0px 8px;
+}
+
+.item {
+    box-sizing: border-box;
+    height: 100%;
+    padding: 16px 8px;
+}
+
+.item img {
+    display: block;
+    height: 100%;
+}
+
+

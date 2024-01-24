@@ -1,0 +1,23 @@
+
+DIV{
+background-color:aqua;
+border: solid 1px;
+border-radius: 3%;
+width :50%;
+box-shadow: inset ;
+}
+#Titulo1{
+background-color: yellow;
+}
+#Titulo2{
+background-color: blueviolet;
+}
+em{
+color: aliceblue ;
+}
+#Titulo3{
+background-color: red;
+}
+#Titulo4{
+background-color: green;
+}

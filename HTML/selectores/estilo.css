@@ -1,0 +1,31 @@
+
+*{color:blue}
+
+.miclase{
+  border:solid 1px red
+}
+#miidentificador {
+  background-color:aqua
+}
+li{
+  background-color:grey
+}
+ul{
+  background-color:yellow
+}
+h1,h1{
+  border:solid 1px red
+}
+
+p>a{
+  background-color:yellow
+}
+p+div{
+  border:solid 2px blue
+}
+p[lang="es"]{
+  background-color:chocolate
+}
+p[lang="en"]{
+  background-color:red
+}

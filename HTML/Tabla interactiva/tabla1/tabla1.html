@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tablita</title>
+</head>
+<style>
+    h1{
+        color: blue;
+        letter-spacing: 3;
+    }
+    body{
+        text-align: center;
+    }
+    table{
+        border-collapse: collapse;
+        border: solid 2px;
+        margin: auto;
+    }
+    thead{
+        color: white;
+        background-color: green;
+        border: solid 1px;
+    }
+    tr{
+        border: solid 1px;
+    }
+    td:nth-child(3){
+        text-align: right;
+    }
+    th{
+        text-align: left;
+    }
+    .cuerpo:hover{
+        background-color: yellow;
+    }
+    tr:nth-child(even){
+        background-color: grey;
+    }
+</style>
+<body>
+    <table style="border: 1px dotted black;">
+>
+        <thead> 
+            <h1> Destinos frecuentes</h1> 
+        </thead>
+        <tbody>
+
+            <tr>
+                <th>Origen</th>
+                <th>Destino</th>
+                <th>Precio Medio</th>
+
+            </tr>
+            
+            <tr>
+                <td>Madrid</td>
+                <td>Málaga</td>
+                <td>100</td>
+            </tr>
+
+            <tr>
+                <td>Palma de mallorca</td>
+                <td>Marsella</td>
+                <td>200</td>
+            </tr>
+
+            <tr>
+                <td>Tarragona </td>
+                <td>Sevilla</td>
+                <td>500</td>
+            </tr>
+        </tbody>
+        <tfoot>
+        </tfoot>
+    </table>
+</body>
+</html>

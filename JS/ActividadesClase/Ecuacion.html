@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>Ecuación de segundo grado</title>
+        <script>
+                // Pedimos al usuario que ingrese los valores de a, b y c
+            let a = parseFloat(prompt("Introduce el valor de a:"));
+            let b = parseFloat(prompt("Introduce el valor de b:"));
+            let c = parseFloat(prompt("Introduce el valor de c:"));
+
+            // Calculamos el discriminante
+            let discriminante = Math.pow(b, 2) - 4 * a * c;
+
+            // Verificamos si el discriminante es positivo
+            if (discriminante > 0) {
+                var x1 = (-b + Math.sqrt(discriminante)) / (2 * a);
+                var x2 = (-b - Math.sqrt(discriminante)) / (2 * a);
+                 console.log(`Las soluciones son x1 = ${x1} y x2 = ${x2}`);
+            } else if (discriminante === 0) { // Verificamos si el discriminante es cero
+                 var x = -b / (2 * a);
+                  console.log(`La solución es x = ${x}`);
+            } else { // El discriminante es negativo
+                console.log("La ecuación no tiene soluciones reales");
+            }
+        </script>
+    </head>
+    <body>
+  
+    </body>
+</html>

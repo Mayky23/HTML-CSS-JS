@@ -1,0 +1,49 @@
+
+
+#cabezera{
+    border: solid 1px;
+    border-radius: 3%;
+    width :100%;
+    height: 25%;  
+}
+header{
+    background-image: url("../imagenes/coche_PORTADA.png");
+    background-size: cover;
+    background-position: center ;
+    
+}
+#registro{
+    border: solid 2px;
+    border-radius: 3%;
+    width :5%;
+    height: 5%;
+}
+
+aside nav{
+    display: block;
+    background-color: whitesmoke;
+    border: 1px solid black;
+    border-radius: 5%;
+}
+
+aside {
+    float: left;
+    width: 200px;
+    height: 150px; 
+    padding-top: 40px;
+}
+
+#general{
+    width: auto ;
+    height: 200%; 
+    background-color:#D5DBDB ;
+    padding: 2%;
+    padding-left: 16%;
+    border: solid 1px;
+    border-radius: 3%;
+}
+pre{
+    text-align: center;
+}
+
+

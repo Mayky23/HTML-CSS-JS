@@ -1,0 +1,101 @@
+*{
+    margin: 0 auto;
+    transition: all;
+}
+
+body{
+    border: 2px solid;
+    width: 90%;
+    max-width:700px;
+    background-color: #00AAFF;
+    background-size: cover;
+}
+.padre{
+    background-image: url(./Wave.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.linea_negra{
+    height: 20px;
+    background-color:black;
+    margin-bottom: 20px;
+}
+#datacontenido{
+    margin: 0 auto;
+}
+.nombre_periodico{
+    font-size: 14vh;
+    margin: 0 auto;
+    width: 100%;
+    text-align:center;
+    font-family: 'UnifrakturMaguntia', cursive;
+    color:black;
+}
+.data{
+    height: 40px;
+    border: solid 1px gray;
+    width:100%;
+    margin: 0 auto;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.data ul{
+    width: 100%;
+    margin-left:-40px;
+}
+.data ul li {
+    display: inline-flex;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+.titulo_noticia{
+    margin: 0 auto;
+    text-align:center;
+    width:100%;
+    text-transform: uppercase;
+    font-size: 6.4vh;
+    margin-bottom:10px;
+}
+
+.contenido_aside{
+    width:100%;
+    display:inline-flex;
+}
+.foto img{
+    width: 200px;
+    height: 200px;
+    display:inline-flex;
+    height: 100%;
+}
+.banner{
+    border: solid 5px;
+    border-radius: 4%;
+    border-color: red;
+    color: blue;
+    width: 41%;
+    color: black;
+    font-style: oblique; 
+    font-size: 320%;
+    position: relative;
+    text-align:center;
+    line-height:30px;
+    opacity: 1;
+}
+.banner:hover{
+    background-color: red;
+    transform: scale(0.8,0.8) rotate(360deg) translate(-80px,-10px);
+    transition-delay: 0.1s;
+    transition-duration: 1.7s;
+}
+.contenido{
+    column-count:3;
+    column-gap:10px;
+    column-rule:4px dotted gray;
+}
+.linea_negra2{
+    height: 51px;
+    background-color:black;
+    margin-bottom: 20px;
+}

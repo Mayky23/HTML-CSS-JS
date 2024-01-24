@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Canal de Mayky</title>
+    <link>http://www.fotosgranada.com/DAM2023/MiguelAngel/Mayky.rss</link>
+    <description>Canal con mis trabajos de Lenguaje de Marcas</description>
+    <atom:link href="http://www.fotosgranada.com/DAM2023/MiguelAngel/Mayky.rss" rel="self" type="application/rss+xml" />
+    <pubDate>Mon, 10 Apr 2023 18:36:59 GMT</pubDate>
+    <lastBuildDate>Wed, 12 Apr 2023 15:10:04 GMT</lastBuildDate>
+    <generator>Absolute RSS Editor</generator>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <item>
+      <title>Formulario</title>
+      <link>http://www.fotosgranada.com/DAM2023/MiguelAngel/HTML/formulario/formulario.html</link>
+      <description>Mi trabajo del formulari en html</description>
+      <enclosure url="https://vanacco.com/articulo/formularios/" length="90177" type="image/jpeg" />
+      <guid isPermaLink="false">66BBAB57-97DE-45CB-96FB-9F7C3A16EDD8</guid>
+      <pubDate>Wed, 12 Apr 2023 14:39:44 GMT</pubDate>
+    </item>
+    <item>
+      <title>Curriculum</title>
+      <link>http://www.fotosgranada.com/DAM2023/MiguelAngel/HTML/curriculum/Curriculum.html</link>
+      <description>Mi trabajo del curriculum en html</description>
+      <enclosure url="https://communitools.com/412-plantillas-gratuitas-formato-word-atractivas-crear-curriculum-vitae/" length="6243" type="image/png" />
+      <guid isPermaLink="false">827EF866-DF77-4EA8-AB84-502BCC7FAC2B</guid>
+      <pubDate>Wed, 12 Apr 2023 14:34:09 GMT</pubDate>
+    </item>
+    <item>
+      <title>Calendario</title>
+      <link>http://www.fotosgranada.com/DAM2023/MiguelAngel/HTML/calendario/calendario.html</link>
+      <description>Mi trabajo del calendario en html</description>
+      <enclosure url="https://www.pixtastock.com/illustration/76821759" length="3649" type="image/jpeg" />
+      <guid isPermaLink="false">7E8F8B1B-9063-4A3A-994D-0DF00C1424C5</guid>
+      <pubDate>Wed, 12 Apr 2023 14:20:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>Ajedrez</title>
+      <link>http://www.fotosgranada.com/DAM2023/MiguelAngel/HTML/Ajedrez/ajedrez.html</link>
+      <description>Mi trabajo del ajedrez en html</description>
+      <enclosure url="https://www.eldiario.es/consumoclaro/cuidarse/beneficios-ajedrez-personas-todas-edades_1_1502684.html" length="39174" type="image/jpeg" />
+      <guid isPermaLink="false">7D3A9BAF-0B70-4F29-9477-6C809ACD37C4</guid>
+      <pubDate>Wed, 12 Apr 2023 13:35:01 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

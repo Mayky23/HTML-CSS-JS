@@ -1,0 +1,146 @@
+html{
+  background-image: url("../Imagenes/fondo.jpg");
+  background-repeat: no-repeat; 
+  background-size:cover;
+}
+#divPadre{
+  background-color: #004643;
+  width: 50%;
+  height: auto;
+  border-radius: 8%;
+  margin-left: 25%;
+  text-align: center;
+  box-shadow: 10px 10px 5px 0px black;
+}
+
+h1{
+  color: white;
+}
+
+#tabla-numeros{
+  background-color: #abd1c6;
+  margin-top: 3%;
+  margin-left: 47%;
+  margin-bottom: 3%;
+  width: 19%;
+  text-align: center;
+  border-radius: 10px;
+  border: 3px solid black;
+}
+
+button {
+  background-color: #e6e6e6;
+  margin-bottom: 3%;
+}
+
+#divPadre button {
+  background-color: #e6e6e6;
+}
+
+label{
+  color: white;
+}
+
+table{
+  border-radius: 10px;
+}
+th, td {
+  border: 2px solid black;
+  text-align: center;
+  border-radius: 10px;
+}
+.primo {
+  background-color: red;
+}
+
+.compuesto {
+  background-color: blue;
+}
+  
+.multiplo-5 {
+  background-color:yellow;
+  transform: rotate(25deg);
+}
+  
+.perfecto {
+  background-color: greenyellow;
+  transform: rotate(25deg);
+}
+
+/*----------------------------------------------------------------------------------------------------------------------*/
+/* Necesito mi 10, asi que por aquí dejo escrito el ccs del loader */
+/*----------------------------------------------------------------------------------------------------------------------*/
+
+/* Estilos para el contenedor de la animación de carga */
+.loader {
+  position: relative;
+  width: 120px;
+  height: 90px;
+  margin: 0 auto;
+  margin-top: 7%;
+}
+
+/* Estilos para el punto que rebota */
+.loader:before {
+  content: "";
+  position: absolute;
+  bottom: 30px;
+  left: 50px;
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;
+  background: red;
+  /* Animación para hacer que el punto rebote */
+  animation: loading-bounce 0.5s ease-in-out infinite alternate;
+}
+
+/* Estilos para la barra de progreso */
+.loader:after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 7px;
+  width: 45px;
+  border-radius: 4px;
+  /* Sombra para crear el efecto de la barra de progreso */
+  box-shadow: 0 5px 0 #f2f2f2, -35px 50px 0 #f2f2f2, -70px 95px 0 #f2f2f2;
+  /* Animación para hacer que la barra de progreso se mueva */
+  animation: loading-step 1s ease-in-out infinite;
+}
+
+/* Animación para hacer que el punto rebote */
+@keyframes loading-bounce {
+  0% {
+    transform: scale(1, 0.7);
+  }
+
+  40% {
+    transform: scale(0.8, 1.2);
+  }
+
+  60% {
+    transform: scale(1, 1);
+  }
+
+  100% {
+    bottom: 140px;
+  }
+}
+
+/* Animación para hacer que la barra de progreso se mueva */
+@keyframes loading-step {
+  0% {
+    box-shadow: 0 10px 0 rgba(0, 0, 0, 0),
+            0 10px 0 #f2f2f2,
+            -35px 50px 0 #f2f2f2,
+            -70px 90px 0 #f2f2f2;
+  }
+
+  100% {
+    box-shadow: 0 10px 0 #f2f2f2,
+            -35px 50px 0 #f2f2f2,
+            -70px 90px 0 #f2f2f2,
+            -70px 90px 0 rgba(0, 0, 0, 0);
+  }
+}

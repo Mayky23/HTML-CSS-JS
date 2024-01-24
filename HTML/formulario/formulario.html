@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FORMULARIO</title>
+</head>
+    <body>
+        <img src="circulo.png">
+        <form action="Datos.php" target="" method="post" name="formDatosPersonales">
+            <fieldset>
+                <legend><b>Datos personales</b></legend>
+                <label for="nombre">Nombre</label>
+                <input type="text" name="nombre" id="nombre" placeholder="Escribe tu nombre"/><br>
+                <br>
+                <label for="contraseña">Contraseña</label>
+                <input type="password" name="contraseña" id="contraseña" placeholder="Escribe tu contraseña"/><br>
+                <br>
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email" placeholder="email" required /><br>
+               <br>
+                <input type="checkbox"
+                name="opcion 1">¿Quieres que te enviemos publicidad?<br>
+            </fieldset>
+           <br>
+            <fieldset>
+                <legend><b>Tematica y mes de vacaciones</b></legend>
+                <select name="Opciones" size="1">
+                    <option value="1">Hotel</option>
+                    <option value="2">Casa rural</option>
+                    <option value="3">Piso alquiler</option>
+                </select>
+                <br>
+                <input type="radio"
+                name="opciones">Julio
+                <input type="radio"
+                name="opciones">Agosto
+                <input type="radio"
+                name="opciones">Septiempre
+            </fieldset>
+            <br>
+            <fieldset>
+                <legend><b>Consulta y regalos</b></legend>
+                
+                <textarea name="mensaje" for="mensaje" placeholder="Escribe algo sentimental y profundo" maxlength="300"></textarea><br>
+                <p>Fecha:</p><input type="date">
+                <p>Rango de precios (1000$ - 2000$):</p><input type="range"><br>
+                <p>¿De que color quieres el regalo? :</p><input type="color"><br>
+                <p>Grado de ocupación :</p><input type=""><br>
+                <p>Porcentaje del proyecto finalizado</p>
+                    <progress max="100" value="80"> 
+            
+            </fieldset>
+        
+        </form>
+    </body>
+</html>
