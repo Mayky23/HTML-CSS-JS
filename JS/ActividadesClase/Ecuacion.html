@@ -3,29 +3,36 @@
     <head>
         <meta charset="UTF-8">
         <title>Ecuación de segundo grado</title>
+    </head>
+    <body>
+        <h1>Ecuación de segundo grado</h1>
+        <p id="resultado"></p>
+
         <script>
-                // Pedimos al usuario que ingrese los valores de a, b y c
+            // Pedimos al usuario que ingrese los valores de a, b y c
             let a = parseFloat(prompt("Introduce el valor de a:"));
             let b = parseFloat(prompt("Introduce el valor de b:"));
             let c = parseFloat(prompt("Introduce el valor de c:"));
 
             // Calculamos el discriminante
             let discriminante = Math.pow(b, 2) - 4 * a * c;
+            let resultado;
 
-            // Verificamos si el discriminante es positivo
-            if (discriminante > 0) {
-                var x1 = (-b + Math.sqrt(discriminante)) / (2 * a);
-                var x2 = (-b - Math.sqrt(discriminante)) / (2 * a);
-                 console.log(`Las soluciones son x1 = ${x1} y x2 = ${x2}`);
-            } else if (discriminante === 0) { // Verificamos si el discriminante es cero
-                 var x = -b / (2 * a);
-                  console.log(`La solución es x = ${x}`);
+            if (isNaN(a) || isNaN(b) || isNaN(c)) {
+                resultado = "Los tres valores tienen que ser números";
+            } else if (a === 0) { // Sin el término x² no es de segundo grado, y se dividiría entre cero
+                resultado = "Si a vale 0 no es una ecuación de segundo grado";
+            } else if (discriminante > 0) {
+                let x1 = (-b + Math.sqrt(discriminante)) / (2 * a);
+                let x2 = (-b - Math.sqrt(discriminante)) / (2 * a);
+                resultado = `Las soluciones son x1 = ${x1} y x2 = ${x2}`;
+            } else if (discriminante === 0) {
+                resultado = `La solución es x = ${-b / (2 * a)}`;
             } else { // El discriminante es negativo
-                console.log("La ecuación no tiene soluciones reales");
+                resultado = "La ecuación no tiene soluciones reales";
             }
+
+            document.getElementById("resultado").textContent = resultado;
         </script>
-    </head>
-    <body>
-  
     </body>
 </html>

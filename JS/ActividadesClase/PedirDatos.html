@@ -1,4 +1,5 @@
-<html>
+<!DOCTYPE html>
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <title>Pedir Datos</title>
@@ -13,30 +14,36 @@
   </head>
   <body>
     <h1>Datos del usuario</h1>
-    <script>
-        document.write("<div>")
-                // Pedimos al usuario los datos necesarios
-            var nombre = prompt("Introduce tu nombre:");
-            var apellido1 = prompt("Introduce tu primer apellido:");
-            var apellido2 = prompt("Introduce tu segundo apellido:");
+    <div id="datos"></div>
 
-            // Creamos el correo y la contraseña
-            var correo = nombre.charAt(0).toLowerCase() + apellido1.toLowerCase() + "@medac.com";
+    <script>
+        // Pedimos al usuario los datos necesarios. Si se pulsa Cancelar, se queda vacío
+        var nombre = (prompt("Introduce tu nombre:") || "").trim();
+        var apellido1 = (prompt("Introduce tu primer apellido:") || "").trim();
+        var apellido2 = (prompt("Introduce tu segundo apellido:") || "").trim();
+        var datos = document.getElementById("datos");
+
+        if (nombre === "" || apellido1 === "") {
+            datos.textContent = "Hacen falta al menos el nombre y el primer apellido.";
+        } else {
+            // Creamos el correo (sin tildes ni espacios) y la contraseña
+            var usuario = (nombre.charAt(0) + apellido1).toLowerCase().normalize("NFD").replace(/[^a-z]/g, "");
+            var correo = usuario + "@medac.com";
             var contrasena = nombre.substring(0, 2) + apellido1.substring(0, 2) + "_" + apellido1.charAt(apellido1.length - 1);
 
-            // Creamos la tabla con los datos del usuario
+            // Creamos la tabla con los datos del usuario y la mostramos en la página
             var tabla = document.createElement("table");
-            tabla.innerHTML = `
-                <tr><td>Nombre completo:</td><td>${nombre} ${apellido1} ${apellido2}</td></tr>
-                <tr><td>Correo electrónico:</td><td>${correo}</td></tr>
-                <tr><td>Contraseña:</td><td>${contrasena}</td></tr>
-            `;
-
-            // Mostramos la tabla en la página
-            document.body.appendChild(tabla);
-
-        document.write("</div>")
+            [
+                ["Nombre completo:", [nombre, apellido1, apellido2].join(" ").trim()],
+                ["Correo electrónico:", correo],
+                ["Contraseña:", contrasena]
+            ].forEach(function(dato) {
+                var fila = tabla.insertRow();
+                fila.insertCell().textContent = dato[0];
+                fila.insertCell().textContent = dato[1];
+            });
+            datos.appendChild(tabla);
+        }
     </script>
-    
   </body>
   </html>

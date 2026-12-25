@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -25,15 +25,17 @@
         // Solicitamos el número de tiradas al usuario
         do {
             numTiradas = prompt("Introduce el número de tiradas (debe ser un número entero positivo): ");
-        } while (isNaN(numTiradas) || numTiradas <= 0);
+            // Si se pulsa Cancelar, prompt devuelve null: se sale para no preguntar sin fin
+        } while (numTiradas !== null && !(Number.isInteger(Number(numTiradas)) && numTiradas > 0));
 
         // Creamos la tabla de resultados
         var tablaResultados = "<table><tr><th>Tirada</th><th>" + jugador1.nombre + "</th><th>" + jugador2.nombre + "</th></tr>";
 
         // Realizamos las tiradas y mostramos los resultados
         for (var i = 1; i <= numTiradas; i++) {
-            var resultado1 = Math.round(Math.random() * 5) + 1;
-            var resultado2 = Math.round(Math.random() * 5) + 1;
+            // Con Math.floor las seis caras son igual de probables. Con Math.round, el 1 y el 6 salían la mitad.
+            var resultado1 = Math.floor(Math.random() * 6) + 1;
+            var resultado2 = Math.floor(Math.random() * 6) + 1;
             
             tablaResultados += "<tr><td>" + i + "</td><td>" + resultado1 + "</td><td>" + resultado2 + "</td></tr>";
             
@@ -50,16 +52,20 @@
         tablaResultados += "</table>";
 
         // Mostramos los resultados y el ganador
-        document.write(tablaResultados);
-        document.write("<p>" + jugador1.nombre + " ha ganado " + jugador1.rondas + " rondas.</p>");
-        document.write("<p>" + jugador2.nombre + " ha ganado " + jugador2.rondas + " rondas.</p>");
-
-        if (jugador1.puntos > jugador2.puntos) {
-            document.write("<p>¡" + jugador1.nombre + " ha ganado la partida!</p>");
-        } else if (jugador1.puntos < jugador2.puntos) {
-            document.write("<p>¡" + jugador2.nombre + " ha ganado la partida!</p>");
+        if (numTiradas === null) {
+            document.write("<p>Partida cancelada.</p>");
         } else {
-            document.write("<p>La partida ha terminado en empate.</p>");
+            document.write(tablaResultados);
+            document.write("<p>" + jugador1.nombre + " ha ganado " + jugador1.rondas + " rondas.</p>");
+            document.write("<p>" + jugador2.nombre + " ha ganado " + jugador2.rondas + " rondas.</p>");
+
+            if (jugador1.puntos > jugador2.puntos) {
+                document.write("<p>¡" + jugador1.nombre + " ha ganado la partida!</p>");
+            } else if (jugador1.puntos < jugador2.puntos) {
+                document.write("<p>¡" + jugador2.nombre + " ha ganado la partida!</p>");
+            } else {
+                document.write("<p>La partida ha terminado en empate.</p>");
+            }
         }
 
     </script>

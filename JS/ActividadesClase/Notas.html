@@ -1,4 +1,5 @@
-<html>
+<!DOCTYPE html>
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <title>Tabla de Notas</title>
@@ -51,45 +52,52 @@
     // Pedimos al usuario el número de alumnos
     let numAlumnos = prompt("Introduce el número de alumnos:");
 
-    // Creamos la tabla de notas y la variable para el resumen
-    let tabla = "<table>";
+    // Creamos la tabla de notas
+    let tabla = document.createElement("table");
 
     // Pedimos al usuario los nombres y las notas de los alumnos
     for (let i = 1; i <= numAlumnos; i++) {
         let nombre = prompt(`Introduce el nombre del alumno ${i}:`);
-        let nota = parseInt(prompt(`Introduce la nota del alumno ${i}:`));
+        if (nombre === null) break; // Cancelar termina la lista
 
-        // Validamos que la nota esté entre 0 y 10
-        while (isNaN(nota) || nota < 0 || nota > 10) {
-        nota = parseInt(prompt(`La nota introducida no es válida. Introduce la nota del alumno ${i}:`));
-        }
+        let nota = pedirNota(`Introduce la nota del alumno ${i}:`);
+        if (nota === null) break;
 
-        // Calculamos la clasificación en letra y asignamos una clase CSS según la nota
+        // Calculamos la clasificación en letra. La clase CSS es la misma palabra en minúsculas
         let clasificacion;
         if (nota < 5) {
             clasificacion = "Suspenso";
-            clase = "suspenso";
-        } else if (nota >= 5 && nota < 6) {
+        } else if (nota < 6) {
             clasificacion = "Aprobado";
-            clase = "aprobado";
-        } else if (nota >= 6 && nota < 7) {
+        } else if (nota < 7) {
             clasificacion = "Bien";
-            clase = "bien";
-        } else if (nota >= 7 && nota < 9) {
+        } else if (nota < 9) {
             clasificacion = "Notable";
-            clase = "notable";
         } else {
             clasificacion = "Sobresaliente";
-            clase = "sobresaliente";
         }
 
         // Añadimos una fila a la tabla de notas con los datos del alumno
-        tabla += `<tr><td>${nombre}</td><td>${nota}</td><td class="${clase}">${clasificacion}</td></tr>`;
+        let fila = tabla.insertRow();
+        fila.insertCell().textContent = nombre;
+        fila.insertCell().textContent = nota.toLocaleString("es-ES");
+        let celda = fila.insertCell();
+        celda.textContent = clasificacion;
+        celda.className = clasificacion.toLowerCase();
     }
 
-    // Cerramos la tabla de notas y la mostramos en la página
-    tabla += "</table>";
-    document.getElementById("tablaNotas").innerHTML = tabla;
+    document.getElementById("tablaNotas").appendChild(tabla);
+
+    // Pide una nota entre 0 y 10, con decimales. Devuelve null si se pulsa Cancelar
+    function pedirNota(pregunta) {
+        let respuesta = prompt(pregunta);
+        while (respuesta !== null) {
+            let nota = parseFloat(respuesta.replace(",", "."));
+            if (nota >= 0 && nota <= 10) return nota;
+            respuesta = prompt(`La nota introducida no es válida. ${pregunta}`);
+        }
+        return null;
+    }
     </script>
     
   </body>
