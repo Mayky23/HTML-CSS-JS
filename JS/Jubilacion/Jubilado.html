@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <script>
@@ -8,7 +8,15 @@
         var edad;
         nombre=prompt("Como te llamas?");
         edad=prompt("Cuantos años tienes?");
-        alert("Tu nombre es: " + nombre + " y te quedan " +  (67-edad) + " años para jubilarte ");
+
+        var quedan = 67 - Number(edad);
+        if (!nombre || !edad || isNaN(quedan)) {
+            alert("Necesito tu nombre y tu edad en números");
+        } else if (quedan > 0) {
+            alert("Tu nombre es: " + nombre + " y te quedan " + quedan + " años para jubilarte");
+        } else {
+            alert("Tu nombre es: " + nombre + " y ya te puedes jubilar");
+        }
 
     </script>
     <title>Jubilao</title>
