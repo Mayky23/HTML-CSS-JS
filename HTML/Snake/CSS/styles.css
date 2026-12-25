@@ -7,16 +7,20 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 500px;
-  margin-top: 40px;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+  box-sizing: border-box;
 }
 
 .container_base {
   background-image: url(../IMG/Snake.webp);
   background-size: cover;
   background-repeat: no-repeat;
-  width: 750px;
-  height: 550px;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 760px;
+  padding: 10px;
   border-radius: 35px;
   border: 5px solid black;
   box-shadow: 25px 25px 50px rgb(20, 93, 20), -25px -25px 50px rgb(20, 93, 20);
@@ -39,19 +43,51 @@ body {
   border: 3px solid black;
 }
 
-#container_game{
-  background-image: url(../IMG/cesped.jpg);
+.tablero {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
   margin-top: 20px;
-  flex: 1;
+}
+
+#container_game {
+  background-image: url(../IMG/cesped.jpg);
+  border: 3px solid black;
+  position: relative;
+  aspect-ratio: 1;
+  touch-action: none; /* Deslizar el dedo mueve la serpiente, no la página */
+}
+
+.segmento,
+.comida {
+  position: absolute;
+  width: 5%; /* 20 cajas por lado */
+  height: 5%;
+}
+
+.segmento {
+  background-color: blue;
+  border-radius: 5px;
+}
+
+.comida {
+  background-color: red;
+  border-radius: 50%;
+}
+
+#mensaje {
+  position: absolute;
+  inset: 0;
   display: flex;
   align-items: center;
   justify-content: center;
-  border: 3px solid black;
-  position: relative;
-  width: 400px;
-  height: 400px;
+  margin: 0;
+  color: yellow;
+  font-size: 2rem;
+  font-weight: bold;
+  text-shadow: 0 0 6px black, 0 0 3px black;
+  pointer-events: none;
 }
-
 
 .button_container {
   margin-top: 30px;
