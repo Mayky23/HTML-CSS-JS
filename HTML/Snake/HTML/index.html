@@ -1,22 +1,26 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Snake Game</title>
-  <link rel="stylesheet" type="text/css" href="../CSS/styles.css">
+  <link rel="stylesheet" href="../CSS/styles.css">
 </head>
 
-<body> 
+<body>
   <div class="container_base">
     <div class="marcador">
-      <b>RECORD: <span id="record">0</span>&nbsp;&nbsp;<span id="puntaje">0</span></b>
+      <b>RECORD: <span id="record">0</span>&nbsp;&nbsp;POINTS: <span id="puntaje">0</span></b>
     </div>
 
-    <div id="container_game">
+    <div class="tablero">
+      <div id="container_game"></div>
+      <p id="mensaje" role="status"></p>
     </div>
 
     <div class="button_container">
-      <button id="botonJugar"><b>PLAY</b></button>
-      <button id="botonReiniciar"><b>RESET</b></button>
+      <button type="button" id="botonJugar"><b>PLAY</b></button>
+      <button type="button" id="botonReiniciar"><b>RESET</b></button>
     </div>
   </div>
 
